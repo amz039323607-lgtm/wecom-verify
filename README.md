@@ -1,0 +1,2 @@
+# wecom-verify
+for claw 
